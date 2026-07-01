@@ -1,0 +1,37 @@
+# ==========================================
+# ENGINEERING PORTFOLIO .GITIGNORE
+# ==========================================
+
+# 1. Proprietary & Raw Data (CRITICAL)
+# Ensures you never accidentally upload the Basilisk simulation files
+*.htg
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# 2. Python / ParaView Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# 3. MATLAB Caches & Autosaves
+*.asv
+*.m~
+*.mat
+slprj/
+*.autosave
+
+# 4. OS-Specific Junk Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
